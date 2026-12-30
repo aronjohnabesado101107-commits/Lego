@@ -1,0 +1,18 @@
+{
+  "fps": 30,
+  "duration": 68.59,
+  "shots": [
+    {"key":"hook","start":0.15,"end":5.5,"words":17,"text":"Halos limang milyong Lego ang nahulog sa dagat. At hanggang ngayon, lumalabas pa rin sila sa buhangin."},
+    {"key":"ship","start":5.875,"end":14.111,"words":17,"text":"You see, noong February thirteen, nineteen ninety-seven, naglalayag ang barkong Tokio Express mula Netherlands papuntang New York."},
+    {"key":"cargo","start":14.486,"end":20.213,"words":16,"text":"Sa loob nito, may container na puno ng Lego. Halos limang milyong piraso, papunta sa Amerika."},
+    {"key":"wave","start":20.588,"end":25.065,"words":12,"text":"Dalawampung milya mula sa baybayin ng Cornwall, tumama ang isang napakalaking alon."},
+    {"key":"tilt","start":25.416,"end":30.085,"words":13,"text":"Humilig ang barko ng animnapung degree sa isang gilid, tapos apatnapung degree pabalik."},
+    {"key":"fall","start":30.46,"end":34.205,"words":12,"text":"Animnapu't dalawang container ang nahulog sa dagat. Isa roon ang may Lego."},
+    {"key":"float","start":34.58,"end":38.433,"words":11,"text":"Pero magaan ang Lego. Mahigit tatlong milyong piraso ang kayang lumutang."},
+    {"key":"drift","start":38.797,"end":44.808,"words":16,"text":"Dinala sila ng agos. Ayon sa isang oceanographer, posibleng umabot sila ng animnapu't dalawang libong milya."},
+    {"key":"beach","start":45.183,"end":50.32,"words":14,"text":"Kaya sa apatnapung beach sa Cornwall, may nakitang maliliit na dragon, pugita, at flippers."},
+    {"key":"tracey","start":50.695,"end":57.38,"words":21,"text":"You see, isang beachcomber na si Tracey Williams ang nagtala ng mga nahanap at nagsimula ng grupong Lego Lost at Sea."},
+    {"key":"today","start":57.755,"end":62.729,"words":16,"text":"So hanggang ngayon, halos tatlumpung taon na, may mga piraso pa ring inaanod pabalik sa buhangin."},
+    {"key":"twist","start":63.104,"end":67.845,"words":16,"text":"Ang nakakatawa, karamihan sa mga ito ay may temang dagat. Parang umuwi sila sa tahanan nila."}
+  ]
+}

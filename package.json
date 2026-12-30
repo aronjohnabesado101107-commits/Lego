@@ -1,0 +1,26 @@
+{
+  "name": "lego-lost-at-sea",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render src/index.jsx Story out/video.mp4 --browser-executable=/usr/bin/google-chrome",
+    "render": "remotion render src/index.jsx Story out/video.mp4 --browser-executable=/usr/bin/google-chrome",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@react-three/fiber": "^9.4.0",
+    "@remotion/three": "^4.0.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "remotion": "^4.0.0",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/three": "^0.180.0",
+    "typescript": "^5.9.0"
+  }
+}
